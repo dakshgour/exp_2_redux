@@ -1,0 +1,36 @@
+{
+  "posts": [
+    {
+      "id": "p1",
+      "content": "Launching our new product line today!",
+      "platform": "Twitter",
+      "createdAt": "2026-08-10T09:00:00.000Z"
+    },
+    {
+      "id": "p2",
+      "content": "Behind the scenes of our design process.",
+      "platform": "Instagram",
+      "createdAt": "2026-08-11T14:30:00.000Z"
+    },
+    {
+      "id": "p3",
+      "content": "Q3 hiring is open — come build with us.",
+      "platform": "LinkedIn",
+      "createdAt": "2026-08-12T11:15:00.000Z"
+    }
+  ],
+  "platforms": [
+    {
+      "id": "pl1",
+      "name": "Twitter"
+    },
+    {
+      "id": "pl2",
+      "name": "Instagram"
+    },
+    {
+      "id": "pl3",
+      "name": "LinkedIn"
+    }
+  ]
+}
